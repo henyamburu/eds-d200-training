@@ -10,6 +10,14 @@
  * governing permissions and limitations under the License.
  */
 
+ body {
+    background-color: #eef5ff;
+}
+
+h1 {
+    color: #174ea6;
+}
+
 :root {
   /* colors */
   --background-color: white;
